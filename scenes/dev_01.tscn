@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c2y3taijipest"]
+
+[ext_resource type="Texture2D" uid="uid://ch6e7jtvy55ki" path="res://assets/Hombre de oficina en diferentes poses.png" id="1_swmio"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a0ola"]
+size = Vector2(186, 347)
+
+[node name="Dev01" type="CharacterBody2D" unique_id=167250069]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1031539468]
+position = Vector2(-4.499998, -229.5)
+scale = Vector2(0.56640625, 0.40722656)
+texture = ExtResource("1_swmio")
+hframes = 6
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=453609151]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D" unique_id=1259691461]
+position = Vector2(39.724136, -1.2278175)
+shape = SubResource("RectangleShape2D_a0ola")
